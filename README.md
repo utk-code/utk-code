@@ -38,7 +38,7 @@ const utkarsh = {
 
 </td>
 <td width="46%" valign="middle" align="center">
-  <img src="./assets/about-visual.webp" alt="Classical thinker sculpture with illuminated inner doorway" width="100%" />
+  <img src="./assets/about-visual.gif" alt="Spinning iridescent oil-paint palette" width="88%" />
 </td>
 </tr>
 </table>
